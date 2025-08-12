@@ -95,9 +95,9 @@ export default function App() {
         keyboardVerticalOffset={Platform.OS === 'ios' ? 90 : 20}
         style={styles.writeTaskWrapper}
       >
-        <TextInput style={styles.input} placeholder="write a task" value={task}  onChangeText={text => setTask(text)}/>
+        <TextInput testID="task-input" style={styles.input} placeholder="write a task" value={task}  onChangeText={text => setTask(text)}/>
 
-        <TouchableOpacity onPress={()=> handleAddTask()}>
+        <TouchableOpacity testID="add-button" onPress={()=> handleAddTask()}>
           <View style={styles.addWrapper}>
             <Text style={styles.addText}>+</Text>
           </View>
