@@ -75,6 +75,7 @@ Generate coverage report:
 yarn test:coverage
 ```
 ### Project structure
+```bash
 react-native-todolist/
 ├── components/
 │   └── Task.tsx           # Reusable task item
@@ -86,6 +87,7 @@ react-native-todolist/
 ├── jest.config.js          # Jest configuration
 ├── tsconfig.json           # TypeScript config
 └── README.md
+```
 
 ### How It Works
 - Tasks are stored in React state with a unique id, text, and completed flag.
