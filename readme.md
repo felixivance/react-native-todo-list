@@ -27,7 +27,6 @@ A sleek, fully type-safe To-Do list application built with **React Native** and 
 |-----------|----------------|
 | ![Home](screenshots/home.jpg) | ![Keyboard](screenshots/keyboard.jpg) |
 
-> *(Add actual screenshots to a `/screenshots` folder in your repo)*
 
 ---
 
